@@ -70,7 +70,7 @@ Cache keys are based on the **symbol + quarter**. A blank quarter is treated as 
 
 ## Model Selection
 You can switch Claude models via the `CLAUDE_MODEL` environment variable:
-- `claude-haiku-4-5` (default)
+- `claude-haiku-5-5` (default)
 - `claude-sonnet-4-6`
 - `claude-opus-4-6`
 

@@ -56,7 +56,7 @@ def call_llm(llm_input: str, max_retries: int = 3) -> str:
     for attempt in range(1, max_retries + 1):
         try:
             response = _get_client().messages.create(
-                model="claude-opus-4-6",
+                model="claude-opus-5-6",
                 max_tokens=4096,
                 system=SYSTEM_PROMPT,
                 messages=[{"role": "user", "content": llm_input}],
