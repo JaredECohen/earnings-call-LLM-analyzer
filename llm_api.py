@@ -43,7 +43,7 @@ def _get_client():
 
 # Prompt caches are model-scoped, so the model is pinned once per process rather
 # than re-read on every attempt.
-MODEL_NAME = os.getenv("CLAUDE_MODEL", "claude-haiku-4-5")
+MODEL_NAME = os.getenv("CLAUDE_MODEL", "claude-haiku-5-5")
 
 # Output budget per call. A full five-section analysis of two transcripts runs
 # well past 4,096 output tokens (MSFT 2026Q1 hit that ceiling on every initial
